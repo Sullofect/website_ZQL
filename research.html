@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="Will Liu">
+
+    <link rel="icon" href="img/favicon.ico" type="image/ico" sizes="16x16">
+
+    <title></title>
+
+    <!-- Latest compiled and minified CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.2/css/bootstrap.min.css">
+
+    <!-- Custom CSS -->
+    <link href="./css/style04.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.8.0/dist/leaflet.css" integrity="sha512-hoalWLoI8r4UszCkZ5kL8vayOGVae1oxXe/2A4AO6J9+580uKHDO3JdHb7NzwwzK5xr/Fs0W40kiNHxM9vyTtQ==" crossorigin="" />
+
+
+    <!-- Custom Fonts -->
+    <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css">
+    <link href='https://fonts.googleapis.com/css?family=Playball' rel='stylesheet' type='text/css'>
+
+    <link href='https://fonts.googleapis.com/css?family=Copse' rel='stylesheet' type='text/css'>
+    <link href='https://fonts.googleapis.com/css?family=Yanone+Kaffeesatz:400,200' rel='stylesheet' type='text/css'>
+    <link href='https://fonts.googleapis.com/css?family=Inconsolata' rel='stylesheet' type='text/css'>
+    <link href='https://fonts.googleapis.com/css?family=Oswald' rel='stylesheet' type='text/css'>
+
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+        <script src="https://unpkg.com/leaflet@1.8.0/dist/leaflet.js" integrity="sha512-BB3hKbKWOc9Ez/TAwyWxNXeoV9c1v6FIeYiBieIWkpLjauysF18NzgR1MBNBXf8/KABdlkX68nAhlwcDFLGPCQ==" crossorigin=""></script>
+    <![endif]-->
+
+</head>
+
+<body id="page-top" class="index">
+
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-inverse navbar-fixed-top">
+        <div class="container">
+            <!-- Brand and toggle get grouped for better mobile display -->
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+
+            <!-- Collect the nav links, forms, and other content for toggling -->
+            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1" style='background-color:#f9f5f5'>
+                <ul class="nav navbar-nav navbar-right">
+                    <li>
+                        <a href="./index.html">Home</a>
+                    </li>
+                    <li class="active">
+                        <a href="./research.html">Research</a>
+                    </li>
+                    <li>
+                        <a href="./HE0238-1904.html">Interactive Maps</a>
+                    </li>
+                </ul>
+            </div>
+            <!-- /.navbar-collapse -->
+        </div>
+        <!-- /.container-fluid -->
+    </nav>
+
+
+    <!-- <header>
+        <div class="container">
+        <div class="row">
+        <h2 align="left">Publications</h2>
+        </div>
+        </div>
+    </header> -->
+
+    <!-- <section id="preface">
+        <div class="container">
+           <div class="row">
+                <div class="col-lg-12 text-center section-header">
+                    <br>
+                    <h2 align="left">Interactive Map</h2>
+                    <p class="lead" align="center"><a href="./HE0238-1904.html">HE0238-1904</a></p>
+                </div>
+            </div>
+       </div>
+    </section> -->
+
+
+    <section id="preface">
+        <div class="container">
+           <div class="row">
+                <div class="col-lg-12 text-center section-header">
+                    <br>
+                    <h4 align="left">Project I: Characterization of a Giant Nebula around HE0238-1904</h4>
+                    <p class="lead" align="left">
+                        <br> We discovered a giant, ≈70 kpc-scale nebula in [O II], Hβ, and [O III] around radio-quiet quasar at a redshift of z = 0.6282. 
+                        We conducted characterization to its galactic environment and found that the quasar resides in an unusually overdense environment for a radio-quiet system, 
+                        potential consisting of two groups which may be merging. We also found that the nebula exhibits largely quiescent kinematics and irregular morphology. 
+                        The nebula may arise primarily through interaction-related stripping of CGM/ISM of group members. 
+                        We found that the upper limits on the electron number density implied by the [O II] doublet ratio range from log(n_e /cm^−3) < 1.2 to 2.8. 
+                        However, the densities implied from the measured line ratios between different ions (e.g. [O II], [O III], 
+                        and [Ne V]) and photoionization simulations are often 10−400 times larger. This large discrepancy can be explained by quasar
+                        variability on a time-scale of ≈10^4−10^5 yr. Our key figures can be viewed in <a href="./HE0238-1904.html" class="text_box"> INTERACTIVE MAPS</a>. 
+                    </p>
+                    <h4 align="left">Project II: Investigating a Symmetric Nebula Around a Radio-loud Quasar 3C57</h4>
+                    <p class="lead" align="left">
+                        <br> We explored the origin of a giant nebula around a radio-loud quasar, 3C 57. 
+                            Our investigation reveals that 3C 57 resides in a sparse environment with only 6 galaxies, none of which are spatially and kinematically coincident with the majority of the nebula. 
+                            We also found the nebula exhibits a blueshifted-redshifted pattern with large velocity dispersion and multi-component emission features. 
+                            The observed active kinematics and redshifted-blueshifted morphology suggest that the nebula is unlikely to be solely rotating ISM/CGM gas from the host galaxy. 
+                            Instead, the nebula's characteristics indicate a more complex origin, potentially resulting from a combination of rotating gas and AGN feedback mechanisms.
+                    </p>
+                    <h4 align="left">Project III: Investigating the Origins of Giant Quasar Nebulae</h4>
+                    <p class="lead" align="left">
+                    <br> We will explore the origin of 30 giant quasar nebulae in the CUBS+MUSEQuBES survey. 
+                    Differentiating between these origins relies on nebula morphology and gas kinematics. 
+                    Inflow-originated nebulae are expected to showcase filamentary structures extending ≈ 100 kpc, 
+                    while outflow-related cases typically display multi-component emission features with broad emission wings. 
+                    Nebulae originating from galaxy interactions often exhibit tidal-tail- and head-tail-like structures. 
+                    By distinguishing the origin of nebulae among inflows, outflows, and galaxy interactions, 
+                    this systematic study will provide fundamental insights toward the galactic ecosystems.
+                    </p>
+                    </p>
+                    <!-- <h4 align="left">Project IV: Constraining the CGM metallicity via Photoionization Analysis</h4>
+                    <p class="lead" align="left">
+                    <br> In this project, we explored the origin of 30 Giant nebulae in the CUBS+MUSEQuBES survey. Our investigation will investigate the galactic environment of each system and the kinematics of each nebual, reveal their origins by looking at their galactic 
+                    </p> -->
+                </div>
+                </div>
+            </div>
+       </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-below" id="copyright">
+            <div class="container">
+                <div class="row">
+                  &copy; 2022 Will Liu, Ann Arbor, Michigan
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- Scroll to Top Button (Only visible on small and extra-small screen sizes) -->
+    <div class="scroll-top page-scroll visible-xs visble-sm">
+        <a class="btn btn-primary" href="#page-top">
+            <i class="fa fa-chevron-up"></i>
+        </a>
+    </div>
+
+
+
+    <!-- jQuery CDN -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+
+    <!-- Latest compiled and minified JavaScript CDN -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/js/bootstrap.min.js"></script>
+
+    <!-- Additional -->
+
+    <!-- Plugin JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.3/jquery.easing.min.js"></script>
+    <script src="./js/classie.js"></script>
+    <script src="./js/cbpAnimatedHeader.js"></script>
+
+    <!-- Contact Form JavaScript -->
+    <script src="./js/jqBootstrapValidation.js"></script>
+    <script src="./js/contact_me.js"></script>
+
+    <!-- Custom Theme JavaScript -->
+    <script src="./js/freelancer.js"></script>
+
+
+</body>
+
+</html>
